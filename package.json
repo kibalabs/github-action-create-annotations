@@ -15,7 +15,7 @@
     "@actions/github": "^9.1.1"
   },
   "devDependencies": {
-    "@kibalabs/build": "0.14.2-next.22",
+    "@kibalabs/build": "0.14.2-next.23",
     "@types/node": "^24.0.0"
   }
 }
