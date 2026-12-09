@@ -94,6 +94,4 @@ const run = async (): Promise<void> => {
   }
 };
 
-run().catch((error: unknown): void => {
-  setFailed(error instanceof Error ? error.message : String(error));
-});
+void run();
